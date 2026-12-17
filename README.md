@@ -1,12 +1,36 @@
-# React + Vite
+# Grocify – Grocery Store Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive grocery store website built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-5B4CF0?style=for-the-badge&logo=githubpages&logoColor=white)](https://shahid-khan-992.github.io/Grocify-Website/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Grocify – Grocery Store Website preview](./screenshot.png)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Hero section, category cards and featured product listings
+- Category pages for Fruits & Vegetables, Dairy, Sea Food and All Products
+- Discount banner, “how it works” process and store values sections
+- Testimonials slider built with **Swiper**
+- Reusable components (Button, Heading, Banner, CategoryPage) and React Router navigation
+
+## 🛠️ Tech stack
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![Swiper](https://img.shields.io/badge/Swiper-6332F6?style=flat-square&logo=swiper&logoColor=white) ![React Icons](https://img.shields.io/badge/React%20Icons-E91E63?style=flat-square&logo=react&logoColor=white)
+
+## 🚀 Run locally
+
+```bash
+git clone https://github.com/shahid-khan-992/Grocify-Website.git
+cd Grocify-Website
+npm install
+npm run dev
+```
+
+Then open the local URL that Vite prints (usually http://localhost:5173).
+
+## 👤 Author
+
+**Shahid Ayyub** – UI Developer / Front-End Web Designer
+
+[GitHub](https://github.com/shahid-khan-992) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-843baa317)
